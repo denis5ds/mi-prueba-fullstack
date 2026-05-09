@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Huella de carbono global</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- visuaizacion de los datos de carbono por año y pais-->
+  <div id="loading">
+    <div class="spinner"></div>
+    <p id="loading-text">Cargando datos de emisiones...</p>
+  </div>
+
+  <div id="app">
+
+    <h1>Carbono por año y pais</h1>
+
+    <div id="stats">
+      <div class="stat">
+        <span class="stat-label">Año</span>
+        <span class="stat-value" id="current-year">—</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">total global</span>
+        <span class="stat-value" id="world-total">—</span>
+      </div>
+    </div>
+
+    <div id="chart-card">
+      <div id="total-label">total</div>
+      <div id="bars-container"></div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

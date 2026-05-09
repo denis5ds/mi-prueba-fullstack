@@ -1,5 +1,5 @@
 import axios from 'axios'
-
+//modulo que llama la api externa
 export default {
   get(apiUrl) {
     return axios.get(apiUrl, {
@@ -20,5 +20,5 @@ export default {
   async getDataForCountry(countryCode) {
     const resp = await this.get(`https://api.footprintnetwork.org/v1/data/${countryCode}/all/EFCpc`)
     return resp.data
-  }  
+  }
 }
